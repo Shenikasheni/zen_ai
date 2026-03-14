@@ -1,0 +1,4 @@
+.env
+ai_env/
+__pycache__/
+*.db
